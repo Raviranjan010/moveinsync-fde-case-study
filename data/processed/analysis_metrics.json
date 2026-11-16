@@ -4,43 +4,43 @@
     "average_rating": 3.717,
     "median_rating": 5.0,
     "date_range": {
-      "start": "2024-01-11",
-      "end": "2026-11-07"
+      "start": "2024-01-15",
+      "end": "2026-11-14"
     },
     "rating_distribution_counts": {
-      "1": 2084,
+      "1": 2083,
       "2": 271,
-      "3": 238,
-      "4": 641,
-      "5": 4766
+      "3": 239,
+      "4": 640,
+      "5": 4767
     },
     "rating_distribution_percentages": {
-      "1": 26.05,
+      "1": 26.04,
       "2": 3.39,
-      "3": 2.97,
-      "4": 8.01,
-      "5": 59.58
+      "3": 2.99,
+      "4": 8.0,
+      "5": 59.59
     },
     "sentiment_counts": {
       "Positive": 5407,
-      "Negative": 2355,
-      "Neutral": 238
+      "Negative": 2354,
+      "Neutral": 239
     },
     "sentiment_percentages": {
       "Positive": 67.59,
-      "Negative": 29.44,
-      "Neutral": 2.97
+      "Negative": 29.43,
+      "Neutral": 2.99
     },
-    "total_negative_reviews": 2355,
-    "negative_review_rate_pct": 29.44,
+    "total_negative_reviews": 2354,
+    "negative_review_rate_pct": 29.43,
     "denominator_total_reviews": 8000,
-    "denominator_negative_reviews": 2355
+    "denominator_negative_reviews": 2354
   },
   "baseline_reconciliation": {
-    "store_score": 4.6439,
-    "store_ratings_count": 116006,
-    "store_reviews_count": 23800,
-    "collected_at_utc": "2026-11-09T12:15:57.259678+00:00",
+    "store_score": 4.6447,
+    "store_ratings_count": 116204,
+    "store_reviews_count": 23823,
+    "collected_at_utc": "2026-11-16T12:10:40.514875+00:00",
     "sample_mean_rating": 3.717,
     "sample_size": 8000,
     "note": "The store score counts every star rating; the sample counts only written reviews, and people with a bad trip are more likely to write one, so the sample mean is lower."
@@ -54,61 +54,61 @@
       "theme_key": "general_dissatisfaction",
       "label": "General Dissatisfaction",
       "description": "Generic negative sentiment and frustration without a specific technical feature specified.",
-      "total_mentions": 794,
-      "pct_of_all_reviews": 9.93,
-      "negative_mentions": 772,
-      "pct_of_negative_reviews": 32.78,
-      "positive_mentions": 16,
-      "mean_rating": 1.13,
-      "total_upvotes": 283
+      "total_mentions": 792,
+      "pct_of_all_reviews": 9.9,
+      "negative_mentions": 771,
+      "pct_of_negative_reviews": 32.75,
+      "positive_mentions": 15,
+      "mean_rating": 1.12,
+      "total_upvotes": 230
     },
     {
       "theme_key": "app_performance_crash",
       "label": "App Crashes & Performance",
       "description": "App crashing, freezing, blank screens, loading failures, or update breaking the app.",
-      "total_mentions": 614,
-      "pct_of_all_reviews": 7.67,
-      "negative_mentions": 458,
-      "pct_of_negative_reviews": 19.45,
+      "total_mentions": 610,
+      "pct_of_all_reviews": 7.62,
+      "negative_mentions": 455,
+      "pct_of_negative_reviews": 19.33,
       "positive_mentions": 103,
       "mean_rating": 1.88,
-      "total_upvotes": 290
+      "total_upvotes": 292
     },
     {
       "theme_key": "gps_live_tracking",
       "label": "GPS & Live Tracking Glitches",
       "description": "Inaccurate ETA, map auto-zooming out, vehicle marker frozen, route mismatch, or location delay.",
-      "total_mentions": 673,
-      "pct_of_all_reviews": 8.41,
-      "negative_mentions": 370,
-      "pct_of_negative_reviews": 15.71,
-      "positive_mentions": 255,
-      "mean_rating": 2.62,
-      "total_upvotes": 446
+      "total_mentions": 669,
+      "pct_of_all_reviews": 8.36,
+      "negative_mentions": 365,
+      "pct_of_negative_reviews": 15.51,
+      "positive_mentions": 256,
+      "mean_rating": 2.63,
+      "total_upvotes": 394
     },
     {
       "theme_key": "booking_roster_flow",
       "label": "Booking & Roster Flow",
       "description": "Self-booking failures, confusion between login/logout shift timings, slot cutoff, waitlist issues.",
-      "total_mentions": 440,
-      "pct_of_all_reviews": 5.5,
-      "negative_mentions": 271,
-      "pct_of_negative_reviews": 11.51,
-      "positive_mentions": 140,
-      "mean_rating": 2.4,
-      "total_upvotes": 310
+      "total_mentions": 438,
+      "pct_of_all_reviews": 5.47,
+      "negative_mentions": 270,
+      "pct_of_negative_reviews": 11.47,
+      "positive_mentions": 139,
+      "mean_rating": 2.39,
+      "total_upvotes": 312
     },
     {
       "theme_key": "vehicle_delay_pickup",
       "label": "Pickup Delays & Cab No-Show",
       "description": "Late vehicle arrival, incorrect pickup window, excessive waiting time, or driver not reaching point.",
-      "total_mentions": 387,
-      "pct_of_all_reviews": 4.84,
+      "total_mentions": 388,
+      "pct_of_all_reviews": 4.85,
       "negative_mentions": 245,
-      "pct_of_negative_reviews": 10.4,
+      "pct_of_negative_reviews": 10.41,
       "positive_mentions": 110,
       "mean_rating": 2.3,
-      "total_upvotes": 284
+      "total_upvotes": 285
     },
     {
       "theme_key": "login_roster_account",
@@ -126,25 +126,25 @@
       "theme_key": "driver_behavior_safety",
       "label": "Driver Conduct & Commute Safety",
       "description": "Rash driving, speeding, rude demeanor, refusal to turn on AC, unauthorized driver, safety concerns.",
-      "total_mentions": 428,
-      "pct_of_all_reviews": 5.35,
-      "negative_mentions": 215,
-      "pct_of_negative_reviews": 9.13,
-      "positive_mentions": 180,
-      "mean_rating": 2.77,
-      "total_upvotes": 303
+      "total_mentions": 430,
+      "pct_of_all_reviews": 5.38,
+      "negative_mentions": 218,
+      "pct_of_negative_reviews": 9.26,
+      "positive_mentions": 179,
+      "mean_rating": 2.76,
+      "total_upvotes": 302
     },
     {
       "theme_key": "otp_notifications",
       "label": "OTP & Notification Friction",
       "description": "Delayed OTP SMS, seatbelt modal blocking instant OTP retrieval, missing ride alerts, push notification spam.",
-      "total_mentions": 282,
-      "pct_of_all_reviews": 3.52,
-      "negative_mentions": 209,
-      "pct_of_negative_reviews": 8.87,
+      "total_mentions": 281,
+      "pct_of_all_reviews": 3.51,
+      "negative_mentions": 208,
+      "pct_of_negative_reviews": 8.84,
       "positive_mentions": 55,
       "mean_rating": 1.93,
-      "total_upvotes": 219
+      "total_upvotes": 168
     },
     {
       "theme_key": "support_desk_operations",
@@ -153,7 +153,7 @@
       "total_mentions": 176,
       "pct_of_all_reviews": 2.2,
       "negative_mentions": 144,
-      "pct_of_negative_reviews": 6.11,
+      "pct_of_negative_reviews": 6.12,
       "positive_mentions": 31,
       "mean_rating": 1.73,
       "total_upvotes": 122
@@ -162,23 +162,23 @@
       "theme_key": "ui_usability_prompts",
       "label": "UI Usability & Forced Rating Prompts",
       "description": "Forced rating prompt with no skip button, confusing UI redesigns, clunky navigation.",
-      "total_mentions": 407,
-      "pct_of_all_reviews": 5.09,
-      "negative_mentions": 123,
-      "pct_of_negative_reviews": 5.22,
-      "positive_mentions": 268,
-      "mean_rating": 3.67,
+      "total_mentions": 408,
+      "pct_of_all_reviews": 5.1,
+      "negative_mentions": 122,
+      "pct_of_negative_reviews": 5.18,
+      "positive_mentions": 269,
+      "mean_rating": 3.68,
       "total_upvotes": 182
     },
     {
       "theme_key": "positive_commute_experience",
       "label": "Positive Commute Feedback",
       "description": "Praise for timely rides, safety, user-friendly interface, smooth office commute, or great driver.",
-      "total_mentions": 4563,
-      "pct_of_all_reviews": 57.04,
+      "total_mentions": 4561,
+      "pct_of_all_reviews": 57.01,
       "negative_mentions": 118,
       "pct_of_negative_reviews": 5.01,
-      "positive_mentions": 4403,
+      "positive_mentions": 4400,
       "mean_rating": 4.79,
       "total_upvotes": 267
     }
@@ -186,11 +186,11 @@
   "monthly_trends": [
     {
       "year_month": "2024-01",
-      "review_count": 158,
-      "mean_rating": 3.69,
-      "negative_count": 46,
-      "positive_count": 106,
-      "negative_rate": 29.11
+      "review_count": 128,
+      "mean_rating": 3.75,
+      "negative_count": 35,
+      "positive_count": 88,
+      "negative_rate": 27.34
     },
     {
       "year_month": "2024-02",
@@ -362,11 +362,11 @@
     },
     {
       "year_month": "2025-11",
-      "review_count": 157,
+      "review_count": 156,
       "mean_rating": 3.68,
       "negative_count": 48,
-      "positive_count": 106,
-      "negative_rate": 30.57
+      "positive_count": 105,
+      "negative_rate": 30.77
     },
     {
       "year_month": "2025-12",
@@ -386,11 +386,11 @@
     },
     {
       "year_month": "2026-02",
-      "review_count": 204,
-      "mean_rating": 3.73,
-      "negative_count": 62,
+      "review_count": 203,
+      "mean_rating": 3.74,
+      "negative_count": 61,
       "positive_count": 141,
-      "negative_rate": 30.39
+      "negative_rate": 30.05
     },
     {
       "year_month": "2026-03",
@@ -434,11 +434,11 @@
     },
     {
       "year_month": "2026-08",
-      "review_count": 241,
-      "mean_rating": 3.65,
+      "review_count": 240,
+      "mean_rating": 3.64,
       "negative_count": 77,
-      "positive_count": 155,
-      "negative_rate": 31.95
+      "positive_count": 154,
+      "negative_rate": 32.08
     },
     {
       "year_month": "2026-09",
@@ -458,20 +458,20 @@
     },
     {
       "year_month": "2026-11",
-      "review_count": 53,
-      "mean_rating": 3.79,
-      "negative_count": 15,
-      "positive_count": 37,
-      "negative_rate": 28.3
+      "review_count": 86,
+      "mean_rating": 3.69,
+      "negative_count": 26,
+      "positive_count": 57,
+      "negative_rate": 30.23
     }
   ],
   "version_performance": [
     {
       "version": "11.4.13",
-      "review_count": 497,
-      "mean_rating": 3.64,
-      "negative_count": 156,
-      "negative_pct": 31.39
+      "review_count": 472,
+      "mean_rating": 3.67,
+      "negative_count": 145,
+      "negative_pct": 30.72
     },
     {
       "version": "11.5.17",
@@ -482,10 +482,10 @@
     },
     {
       "version": "12.6",
-      "review_count": 285,
+      "review_count": 284,
       "mean_rating": 3.81,
       "negative_count": 74,
-      "negative_pct": 25.96
+      "negative_pct": 26.06
     },
     {
       "version": "11.4.22",
@@ -615,10 +615,10 @@
     },
     {
       "version": "12.19.0",
-      "review_count": 123,
-      "mean_rating": 3.78,
-      "negative_count": 37,
-      "negative_pct": 30.08
+      "review_count": 124,
+      "mean_rating": 3.76,
+      "negative_count": 38,
+      "negative_pct": 30.65
     },
     {
       "version": "12.12.3",
@@ -692,10 +692,10 @@
     },
     {
       "version": "12.16.0",
-      "review_count": 89,
-      "mean_rating": 3.87,
+      "review_count": 88,
+      "mean_rating": 3.85,
       "negative_count": 24,
-      "negative_pct": 26.97
+      "negative_pct": 27.27
     },
     {
       "version": "11.4.18",
@@ -727,10 +727,10 @@
     },
     {
       "version": "12.9.4",
-      "review_count": 81,
-      "mean_rating": 3.7,
-      "negative_count": 25,
-      "negative_pct": 30.86
+      "review_count": 80,
+      "mean_rating": 3.74,
+      "negative_count": 24,
+      "negative_pct": 30.0
     },
     {
       "version": "12.12.2",
@@ -782,6 +782,13 @@
       "negative_pct": 35.94
     },
     {
+      "version": "12.21.0",
+      "review_count": 61,
+      "mean_rating": 3.82,
+      "negative_count": 17,
+      "negative_pct": 27.87
+    },
+    {
       "version": "12.8.2",
       "review_count": 60,
       "mean_rating": 4.02,
@@ -801,13 +808,6 @@
       "mean_rating": 3.92,
       "negative_count": 13,
       "negative_pct": 27.08
-    },
-    {
-      "version": "12.21.0",
-      "review_count": 42,
-      "mean_rating": 3.86,
-      "negative_count": 12,
-      "negative_pct": 28.57
     },
     {
       "version": "12.14.0",
@@ -907,13 +907,6 @@
     "gps_live_tracking": [
       {
         "rating": 1,
-        "date": "2024-01-14",
-        "version": "11.4.13",
-        "upvotes": 53,
-        "text": "One of the worst app. While tracking the cab in map. It's automatically zooming out after 3 4 seconds. Have to zoom in again. It's very frustrating. Besides the tracking is not accurate. OTPs are changing all of sudden. Worst case I've ever faced in the app is, OTP changed after my trip started and the end OTP is not accepting. You guys really have to look into this issues."
-      },
-      {
-        "rating": 1,
         "date": "2024-03-06",
         "version": "11.4.18",
         "upvotes": 34,
@@ -932,6 +925,13 @@
         "version": "11.4.13",
         "upvotes": 19,
         "text": "It's disgusting, worst and useless app. No matter how many times the user zoom in to see the cab location, the app is designed to zoom out immediately, show the cab location and office location and then again show only cab location on high level. Not sure if the architect has designed as per users convenience or for their comfort. Everyone shud gv 1 star rating and corporate shud decommission this app if this is not fixed."
+      },
+      {
+        "rating": 1,
+        "date": "2025-01-15",
+        "version": "11.5.17",
+        "upvotes": 15,
+        "text": "I had a very disappointing experience with Move In Sync. The cab was shown at a different location due to a glitch in the app, but the driver reached the correct location and left without picking me up. When I contacted the helpdesk for assistance, their response was unhelpful, and they did not communicate with me politely. The lack of cooperation and poor customer service was very frustrating."
       }
     ],
     "booking_roster_flow": [
@@ -1057,13 +1057,6 @@
     "otp_notifications": [
       {
         "rating": 1,
-        "date": "2024-01-14",
-        "version": "11.4.13",
-        "upvotes": 53,
-        "text": "One of the worst app. While tracking the cab in map. It's automatically zooming out after 3 4 seconds. Have to zoom in again. It's very frustrating. Besides the tracking is not accurate. OTPs are changing all of sudden. Worst case I've ever faced in the app is, OTP changed after my trip started and the end OTP is not accepting. You guys really have to look into this issues."
-      },
-      {
-        "rating": 1,
         "date": "2025-09-10",
         "version": "12.4",
         "upvotes": 28,
@@ -1082,6 +1075,13 @@
         "version": "12.13.1",
         "upvotes": 10,
         "text": "The GPS tracking system is often unreliable and sometimes shows the driver at an incorrect location, which can lead to unnecessary delays. In addition, the estimated arrival time displayed by the GPS tracker is frequently inaccurate, and the pickup time is rarely synchronized correctly. This has occasionally resulted in missed cab pickups. Notifications are also often delayed or, at times, not received at all, causing me to miss important updates regarding my ride."
+      },
+      {
+        "rating": 1,
+        "date": "2026-06-29",
+        "version": "12.14.1",
+        "upvotes": 10,
+        "text": "I had a suggestion to add a smart notification feature to remind the user for check-in after the vehicle crosses their pickup point. Sometimes, the vehicle arrives late or we miss by mistake to check-in, then we are marked as \"No show\" and it comes as a surprise. Introducing this one feature will help a lot for both transportation and end users. This may sound silly but even a small thing matters a lot."
       }
     ],
     "ui_usability_prompts": [
@@ -1147,13 +1147,6 @@
     "general_dissatisfaction": [
       {
         "rating": 1,
-        "date": "2024-01-14",
-        "version": "11.4.13",
-        "upvotes": 53,
-        "text": "One of the worst app. While tracking the cab in map. It's automatically zooming out after 3 4 seconds. Have to zoom in again. It's very frustrating. Besides the tracking is not accurate. OTPs are changing all of sudden. Worst case I've ever faced in the app is, OTP changed after my trip started and the end OTP is not accepting. You guys really have to look into this issues."
-      },
-      {
-        "rating": 1,
         "date": "2024-03-06",
         "version": "11.4.18",
         "upvotes": 34,
@@ -1172,6 +1165,13 @@
         "version": "11.5.17",
         "upvotes": 15,
         "text": "I had a very disappointing experience with Move In Sync. The cab was shown at a different location due to a glitch in the app, but the driver reached the correct location and left without picking me up. When I contacted the helpdesk for assistance, their response was unhelpful, and they did not communicate with me politely. The lack of cooperation and poor customer service was very frustrating."
+      },
+      {
+        "rating": 1,
+        "date": "2024-07-22",
+        "version": "11.4.34",
+        "upvotes": 14,
+        "text": "Very worst app. I didn't see the tracking and distance will give more and also time tracking is also worst. Instead of this I can see other apps are working souch good. And also the cab is coming for pick up location 1 hour before even though the office location is just 20 mins to my location. I have given complaint on this so many times but no response from the move in sync team. Theor response is very bad and worst."
       }
     ],
     "positive_commute_experience": [
