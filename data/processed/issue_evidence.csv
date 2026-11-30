@@ -1,13 +1,13 @@
 issue,recent_365d_neg,recent_pct_of_neg,alltime_neg,alltime_pct_of_neg
-No specific issue named (rules matched nothing),501,67.3,1572,66.8
-OTP not received / OTP issues,55,7.4,137,5.8
-"Login / session problems (repeated login, SSO, locked out)",54,7.3,209,8.9
-Support / complaint not resolved,44,5.9,101,4.3
-App crashes / won't open / stuck on error,44,5.9,136,5.8
+No specific issue named (rules matched nothing),498,67.6,1570,66.9
+"Login / session problems (repeated login, SSO, locked out)",54,7.3,208,8.9
+OTP not received / OTP issues,53,7.2,137,5.8
+App crashes / won't open / stuck on error,44,6.0,137,5.8
+Support / complaint not resolved,43,5.8,101,4.3
 Driver conduct / safety / AC,31,4.2,104,4.4
-Cab late / no-show / driver didn't come,22,3.0,78,3.3
-ETA / pickup time wrong,16,2.2,44,1.9
-"Live tracking / map (zoom reset, wrong location, not updating)",15,2.0,107,4.5
+Cab late / no-show / driver didn't come,22,3.0,77,3.3
+ETA / pickup time wrong,15,2.0,44,1.9
+"Live tracking / map (zoom reset, wrong location, not updating)",15,2.0,105,4.5
 "Booking / roster failures (can't book, slot, roster)",15,2.0,51,2.2
 Ads / new update disliked,12,1.6,44,1.9
 Forced / repeated rating prompt,7,0.9,21,0.9
