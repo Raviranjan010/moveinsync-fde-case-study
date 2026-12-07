@@ -1,18 +1,18 @@
 {
-  "collection_timestamp_utc": "2026-11-30T14:40:54.097592+00:00",
+  "collection_timestamp_utc": "2026-12-07T14:24:04.148790+00:00",
   "collection_method": "google_play_scraper_api",
   "app_id": "com.moveinsync.ets",
   "app_title": "MoveInSync",
   "developer": "MoveInSync: Enabling Hybrid Workplaces",
-  "current_store_score": 4.6429,
-  "store_ratings_count": 116594,
-  "store_reviews_count": 23883,
+  "current_store_score": 4.6406,
+  "store_ratings_count": 116736,
+  "store_reviews_count": 23903,
   "installs": "1,000,000+",
   "store_url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets",
   "collected_sample_size": 8000,
   "date_range": {
-    "earliest_review_date": "2024-01-23T04:55:05",
-    "latest_review_date": "2026-11-28T15:34:57"
+    "earliest_review_date": "2024-01-25T09:50:48",
+    "latest_review_date": "2026-12-05T14:11:07"
   },
   "query_parameters": {
     "language": "en",

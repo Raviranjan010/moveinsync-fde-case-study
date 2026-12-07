@@ -1,47 +1,47 @@
 {
   "summary": {
     "total_reviews": 8000,
-    "average_rating": 3.722,
+    "average_rating": 3.72,
     "median_rating": 5.0,
     "date_range": {
-      "start": "2024-01-23",
-      "end": "2026-11-28"
+      "start": "2024-01-25",
+      "end": "2026-12-05"
     },
     "rating_distribution_counts": {
-      "1": 2076,
-      "2": 271,
+      "1": 2081,
+      "2": 272,
       "3": 235,
-      "4": 636,
-      "5": 4782
+      "4": 633,
+      "5": 4779
     },
     "rating_distribution_percentages": {
-      "1": 25.95,
-      "2": 3.39,
+      "1": 26.01,
+      "2": 3.4,
       "3": 2.94,
-      "4": 7.95,
-      "5": 59.77
+      "4": 7.91,
+      "5": 59.74
     },
     "sentiment_counts": {
-      "Positive": 5418,
-      "Negative": 2347,
+      "Positive": 5412,
+      "Negative": 2353,
       "Neutral": 235
     },
     "sentiment_percentages": {
-      "Positive": 67.73,
-      "Negative": 29.34,
+      "Positive": 67.65,
+      "Negative": 29.41,
       "Neutral": 2.94
     },
-    "total_negative_reviews": 2347,
-    "negative_review_rate_pct": 29.34,
+    "total_negative_reviews": 2353,
+    "negative_review_rate_pct": 29.41,
     "denominator_total_reviews": 8000,
-    "denominator_negative_reviews": 2347
+    "denominator_negative_reviews": 2353
   },
   "baseline_reconciliation": {
-    "store_score": 4.6429,
-    "store_ratings_count": 116594,
-    "store_reviews_count": 23883,
-    "collected_at_utc": "2026-11-30T14:40:54.097592+00:00",
-    "sample_mean_rating": 3.722,
+    "store_score": 4.6406,
+    "store_ratings_count": 116736,
+    "store_reviews_count": 23903,
+    "collected_at_utc": "2026-12-07T14:24:04.148790+00:00",
+    "sample_mean_rating": 3.72,
     "sample_size": 8000,
     "note": "The store score counts every star rating; the sample counts only written reviews, and people with a bad trip are more likely to write one, so the sample mean is lower."
   },
@@ -57,32 +57,32 @@
       "total_mentions": 785,
       "pct_of_all_reviews": 9.81,
       "negative_mentions": 764,
-      "pct_of_negative_reviews": 32.55,
+      "pct_of_negative_reviews": 32.47,
       "positive_mentions": 15,
       "mean_rating": 1.12,
-      "total_upvotes": 232
+      "total_upvotes": 233
     },
     {
       "theme_key": "app_performance_crash",
       "label": "App Crashes & Performance",
       "description": "App crashing, freezing, blank screens, loading failures, or update breaking the app.",
-      "total_mentions": 604,
-      "pct_of_all_reviews": 7.55,
-      "negative_mentions": 450,
-      "pct_of_negative_reviews": 19.17,
+      "total_mentions": 606,
+      "pct_of_all_reviews": 7.58,
+      "negative_mentions": 452,
+      "pct_of_negative_reviews": 19.21,
       "positive_mentions": 103,
-      "mean_rating": 1.89,
-      "total_upvotes": 297
+      "mean_rating": 1.88,
+      "total_upvotes": 298
     },
     {
       "theme_key": "gps_live_tracking",
       "label": "GPS & Live Tracking Glitches",
       "description": "Inaccurate ETA, map auto-zooming out, vehicle marker frozen, route mismatch, or location delay.",
-      "total_mentions": 668,
-      "pct_of_all_reviews": 8.35,
-      "negative_mentions": 362,
-      "pct_of_negative_reviews": 15.42,
-      "positive_mentions": 257,
+      "total_mentions": 671,
+      "pct_of_all_reviews": 8.39,
+      "negative_mentions": 363,
+      "pct_of_negative_reviews": 15.43,
+      "positive_mentions": 259,
       "mean_rating": 2.65,
       "total_upvotes": 398
     },
@@ -90,34 +90,34 @@
       "theme_key": "booking_roster_flow",
       "label": "Booking & Roster Flow",
       "description": "Self-booking failures, confusion between login/logout shift timings, slot cutoff, waitlist issues.",
-      "total_mentions": 432,
-      "pct_of_all_reviews": 5.4,
-      "negative_mentions": 266,
-      "pct_of_negative_reviews": 11.33,
+      "total_mentions": 434,
+      "pct_of_all_reviews": 5.42,
+      "negative_mentions": 268,
+      "pct_of_negative_reviews": 11.39,
       "positive_mentions": 137,
       "mean_rating": 2.39,
-      "total_upvotes": 314
+      "total_upvotes": 316
     },
     {
       "theme_key": "vehicle_delay_pickup",
       "label": "Pickup Delays & Cab No-Show",
       "description": "Late vehicle arrival, incorrect pickup window, excessive waiting time, or driver not reaching point.",
-      "total_mentions": 382,
-      "pct_of_all_reviews": 4.78,
-      "negative_mentions": 242,
-      "pct_of_negative_reviews": 10.31,
+      "total_mentions": 381,
+      "pct_of_all_reviews": 4.76,
+      "negative_mentions": 240,
+      "pct_of_negative_reviews": 10.2,
       "positive_mentions": 109,
-      "mean_rating": 2.3,
-      "total_upvotes": 285
+      "mean_rating": 2.31,
+      "total_upvotes": 283
     },
     {
       "theme_key": "login_roster_account",
       "label": "Login, SSO & Session Expiry",
       "description": "Frequent automatic logouts, SSO sign-in failures, credentials rejected, or account locked.",
-      "total_mentions": 262,
-      "pct_of_all_reviews": 3.28,
+      "total_mentions": 261,
+      "pct_of_all_reviews": 3.26,
       "negative_mentions": 226,
-      "pct_of_negative_reviews": 9.63,
+      "pct_of_negative_reviews": 9.6,
       "positive_mentions": 16,
       "mean_rating": 1.48,
       "total_upvotes": 151
@@ -126,25 +126,25 @@
       "theme_key": "driver_behavior_safety",
       "label": "Driver Conduct & Commute Safety",
       "description": "Rash driving, speeding, rude demeanor, refusal to turn on AC, unauthorized driver, safety concerns.",
-      "total_mentions": 430,
-      "pct_of_all_reviews": 5.38,
-      "negative_mentions": 219,
-      "pct_of_negative_reviews": 9.33,
+      "total_mentions": 431,
+      "pct_of_all_reviews": 5.39,
+      "negative_mentions": 220,
+      "pct_of_negative_reviews": 9.35,
       "positive_mentions": 179,
-      "mean_rating": 2.76,
-      "total_upvotes": 304
+      "mean_rating": 2.75,
+      "total_upvotes": 303
     },
     {
       "theme_key": "otp_notifications",
       "label": "OTP & Notification Friction",
       "description": "Delayed OTP SMS, seatbelt modal blocking instant OTP retrieval, missing ride alerts, push notification spam.",
-      "total_mentions": 283,
-      "pct_of_all_reviews": 3.54,
-      "negative_mentions": 211,
-      "pct_of_negative_reviews": 8.99,
+      "total_mentions": 284,
+      "pct_of_all_reviews": 3.55,
+      "negative_mentions": 212,
+      "pct_of_negative_reviews": 9.01,
       "positive_mentions": 55,
       "mean_rating": 1.92,
-      "total_upvotes": 169
+      "total_upvotes": 170
     },
     {
       "theme_key": "support_desk_operations",
@@ -153,7 +153,7 @@
       "total_mentions": 177,
       "pct_of_all_reviews": 2.21,
       "negative_mentions": 145,
-      "pct_of_negative_reviews": 6.18,
+      "pct_of_negative_reviews": 6.16,
       "positive_mentions": 31,
       "mean_rating": 1.73,
       "total_upvotes": 123
@@ -162,23 +162,23 @@
       "theme_key": "ui_usability_prompts",
       "label": "UI Usability & Forced Rating Prompts",
       "description": "Forced rating prompt with no skip button, confusing UI redesigns, clunky navigation.",
-      "total_mentions": 407,
-      "pct_of_all_reviews": 5.09,
+      "total_mentions": 406,
+      "pct_of_all_reviews": 5.08,
       "negative_mentions": 122,
-      "pct_of_negative_reviews": 5.2,
-      "positive_mentions": 268,
+      "pct_of_negative_reviews": 5.18,
+      "positive_mentions": 267,
       "mean_rating": 3.67,
-      "total_upvotes": 183
+      "total_upvotes": 184
     },
     {
       "theme_key": "positive_commute_experience",
       "label": "Positive Commute Feedback",
       "description": "Praise for timely rides, safety, user-friendly interface, smooth office commute, or great driver.",
-      "total_mentions": 4574,
-      "pct_of_all_reviews": 57.17,
+      "total_mentions": 4569,
+      "pct_of_all_reviews": 57.11,
       "negative_mentions": 116,
-      "pct_of_negative_reviews": 4.94,
-      "positive_mentions": 4416,
+      "pct_of_negative_reviews": 4.93,
+      "positive_mentions": 4411,
       "mean_rating": 4.79,
       "total_upvotes": 268
     }
@@ -186,11 +186,11 @@
   "monthly_trends": [
     {
       "year_month": "2024-01",
-      "review_count": 64,
-      "mean_rating": 3.81,
-      "negative_count": 17,
-      "positive_count": 46,
-      "negative_rate": 26.56
+      "review_count": 44,
+      "mean_rating": 3.66,
+      "negative_count": 14,
+      "positive_count": 30,
+      "negative_rate": 31.82
     },
     {
       "year_month": "2024-02",
@@ -274,11 +274,11 @@
     },
     {
       "year_month": "2024-12",
-      "review_count": 208,
-      "mean_rating": 3.77,
+      "review_count": 207,
+      "mean_rating": 3.76,
       "negative_count": 57,
-      "positive_count": 147,
-      "negative_rate": 27.4
+      "positive_count": 146,
+      "negative_rate": 27.54
     },
     {
       "year_month": "2025-01",
@@ -306,11 +306,11 @@
     },
     {
       "year_month": "2025-04",
-      "review_count": 231,
-      "mean_rating": 3.84,
-      "negative_count": 61,
-      "positive_count": 165,
-      "negative_rate": 26.41
+      "review_count": 229,
+      "mean_rating": 3.85,
+      "negative_count": 60,
+      "positive_count": 164,
+      "negative_rate": 26.2
     },
     {
       "year_month": "2025-05",
@@ -338,11 +338,11 @@
     },
     {
       "year_month": "2025-08",
-      "review_count": 237,
-      "mean_rating": 3.67,
-      "negative_count": 72,
+      "review_count": 236,
+      "mean_rating": 3.68,
+      "negative_count": 71,
       "positive_count": 158,
-      "negative_rate": 30.38
+      "negative_rate": 30.08
     },
     {
       "year_month": "2025-09",
@@ -410,11 +410,11 @@
     },
     {
       "year_month": "2026-05",
-      "review_count": 242,
-      "mean_rating": 4.0,
-      "negative_count": 53,
-      "positive_count": 181,
-      "negative_rate": 21.9
+      "review_count": 240,
+      "mean_rating": 4.02,
+      "negative_count": 52,
+      "positive_count": 180,
+      "negative_rate": 21.67
     },
     {
       "year_month": "2026-06",
@@ -458,11 +458,19 @@
     },
     {
       "year_month": "2026-11",
-      "review_count": 155,
-      "mean_rating": 3.97,
-      "negative_count": 37,
-      "positive_count": 114,
-      "negative_rate": 23.87
+      "review_count": 159,
+      "mean_rating": 3.96,
+      "negative_count": 39,
+      "positive_count": 116,
+      "negative_rate": 24.53
+    },
+    {
+      "year_month": "2026-12",
+      "review_count": 22,
+      "mean_rating": 3.05,
+      "negative_count": 10,
+      "positive_count": 11,
+      "negative_rate": 45.45
     }
   ],
   "version_performance": [
@@ -475,10 +483,10 @@
     },
     {
       "version": "11.4.13",
-      "review_count": 414,
-      "mean_rating": 3.68,
-      "negative_count": 128,
-      "negative_pct": 30.92
+      "review_count": 398,
+      "mean_rating": 3.65,
+      "negative_count": 126,
+      "negative_pct": 31.66
     },
     {
       "version": "12.6",
@@ -517,10 +525,10 @@
     },
     {
       "version": "11.5.21",
-      "review_count": 211,
-      "mean_rating": 3.84,
+      "review_count": 210,
+      "mean_rating": 3.83,
       "negative_count": 57,
-      "negative_pct": 27.01
+      "negative_pct": 27.14
     },
     {
       "version": "11.4.34",
@@ -559,10 +567,10 @@
     },
     {
       "version": "12.3",
-      "review_count": 152,
-      "mean_rating": 3.63,
-      "negative_count": 48,
-      "negative_pct": 31.58
+      "review_count": 151,
+      "mean_rating": 3.65,
+      "negative_count": 47,
+      "negative_pct": 31.13
     },
     {
       "version": "12.0",
@@ -748,17 +756,17 @@
     },
     {
       "version": "12.12.0",
-      "review_count": 69,
+      "review_count": 68,
       "mean_rating": 4.0,
       "negative_count": 15,
-      "negative_pct": 21.74
+      "negative_pct": 22.06
     },
     {
       "version": "11.5.13",
-      "review_count": 68,
-      "mean_rating": 3.9,
+      "review_count": 67,
+      "mean_rating": 3.88,
       "negative_count": 16,
-      "negative_pct": 23.53
+      "negative_pct": 23.88
     },
     {
       "version": "12.11.0",
@@ -775,18 +783,18 @@
       "negative_pct": 20.0
     },
     {
+      "version": "12.21.0",
+      "review_count": 65,
+      "mean_rating": 3.85,
+      "negative_count": 18,
+      "negative_pct": 27.69
+    },
+    {
       "version": "11.5.12",
       "review_count": 64,
       "mean_rating": 3.42,
       "negative_count": 23,
       "negative_pct": 35.94
-    },
-    {
-      "version": "12.21.0",
-      "review_count": 64,
-      "mean_rating": 3.89,
-      "negative_count": 17,
-      "negative_pct": 26.56
     },
     {
       "version": "12.8.2",
@@ -797,10 +805,10 @@
     },
     {
       "version": "12.22.0",
-      "review_count": 53,
-      "mean_rating": 4.42,
-      "negative_count": 7,
-      "negative_pct": 13.21
+      "review_count": 55,
+      "mean_rating": 4.31,
+      "negative_count": 9,
+      "negative_pct": 16.36
     },
     {
       "version": "11.4.29",
